@@ -20,7 +20,7 @@ sudo firewall-cmd --list-all
 ```
 Mantener SELinux y firewalld activos.
 
-## 04. Pruebas y solución de problemas
+## 04. Pruebas de Aceptación y Troubleshooting
 **Resultado:**
 - Usuario: jmarquez
 - Hostname: localhost
