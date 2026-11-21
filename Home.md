@@ -1,8 +1,7 @@
 # Examen práctico de Linux – CentOS
 
-**Estudiante:** [Justin Omali Márquez Pesántez]  
-**Sistema operativo:** CentOS Stream 10  
-**Modalidad:** Individual
+**Estudiante:** Justin Omali Márquez Pesántez
+**Sistema operativo:** CentOS Stream 10 
 
 ## Descripción del proyecto
 
