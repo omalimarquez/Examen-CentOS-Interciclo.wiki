@@ -1,11 +1,8 @@
 # Examen práctico de Linux – CentOS
 
 **Estudiante:** Justin Omali Márquez Pesántez
-**Sistema operativo:** CentOS Stream 10 
 
-## Descripción del proyecto
-
-Este proyecto presenta la instalación, configuración y comprobación de tres servicios de red en Linux:
+## Descripción
 
 - **DNS:** resolución de nombres de dominio.
 - **HTTPD:** servidor web Apache.
