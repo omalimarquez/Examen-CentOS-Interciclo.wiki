@@ -1,8 +1,7 @@
-## 01. Arquitectura y requisitos
+## 01. Arquitectura y Requisitos
 
 El servidor Apache permite alojar y mostrar páginas web dentro de la red local.
 
-- **Sistema operativo:** CentOS Stream 10.
 - **Servidor web:** Apache HTTPD.
 - **Dirección IP:** 192.168.0.3.
 - **Dominio:** web.interciclo.lab.
