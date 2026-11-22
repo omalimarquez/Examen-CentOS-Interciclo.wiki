@@ -29,6 +29,16 @@ Se comprobó que SSH estuviera escuchando en el puerto configurado mediante:
 
     sudo ss -tlnp | grep sshd
 
+**Respaldo de configuración:**
+
+Se realizó una copia de seguridad de la configuración actual de SSH mediante:
+
+    sudo cp -a /etc/ssh/sshd_config /root/backups_interciclo/sshd_config.backup
+
+Archivo de respaldo:
+
+    /root/backups_interciclo/sshd_config.backup
+
 ## 3. Aseguramiento Seguridad SELinux/Firewall
 
 Se comprobó el estado de SELinux mediante:
@@ -62,3 +72,21 @@ Al intentar conectarse mediante el dominio ssh.interciclo.lab, Windows no recono
 **Solución aplicada:**
 
 Se revisó la configuración DNS del adaptador Wi-Fi y se corrigió la resolución de nombres para utilizar el servidor DNS CentOS (192.168.0.3). Después de realizar la comprobación, la conexión SSH mediante el dominio funcionó correctamente.
+
+**Evidencias:**
+
+Estado del servicio SSH
+
+<img width="504" height="194" alt="Estado ssh" src="https://github.com/user-attachments/assets/cfdba29a-0f35-4723-be2e-129b35852e0f" />
+
+Respaldo
+
+<img width="412" height="15" alt="03-Respaldo" src="https://github.com/user-attachments/assets/71102f9a-4fc8-4197-bd20-bf7ff9d2f6ff" />
+
+Firewall y SELinux
+
+<img width="323" height="260" alt="03-firewall" src="https://github.com/user-attachments/assets/e4467816-856e-4328-a394-446ead62c77e" />
+
+Conexión exitosa desde MobaXterm
+
+<img width="701" height="365" alt="03-conexion" src="https://github.com/user-attachments/assets/d535a734-bfbb-4c04-a635-263979086d91" />
