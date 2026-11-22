@@ -1,4 +1,4 @@
-# Examen práctico de Linux – CentOS
+# Examen práctico
 
 **Estudiante:** Justin Omali Márquez Pesántez
 
