@@ -6,7 +6,6 @@ DNS permite convertir nombres de dominio en direcciones IP. Se configuró la zon
 - Servicio DNS: BIND (named).
 - Dominio: interciclo.lab.
 - Dirección IP: 192.168.0.3.
-- Puerto: 53 UDP/TCP.
 
 ## 02. Despliegue y configuración
 
