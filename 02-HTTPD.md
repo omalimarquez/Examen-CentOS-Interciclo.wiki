@@ -1,5 +1,3 @@
-# 02 - Servidor Web HTTPD (Apache)
-
 ## 01. Arquitectura y requisitos
 
 El servidor Apache permite alojar y mostrar páginas web dentro de la red local.
