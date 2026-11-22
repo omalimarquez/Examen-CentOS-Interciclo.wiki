@@ -71,7 +71,7 @@ Para comprobar las reglas:
 
 **Evidencias:**
 
-Agregar capturas del estado de Apache, la copia de seguridad, la página personalizada y las pruebas de acceso mediante el dominio.
+Estado de Apache, la copia de seguridad, la página personalizada y las pruebas de acceso mediante el dominio.
 
 Apache activo
 
