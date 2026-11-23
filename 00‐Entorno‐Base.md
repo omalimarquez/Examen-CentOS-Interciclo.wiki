@@ -1,5 +1,11 @@
 ## 01. Arquitectura y requisitos
-Servidor CentOS Stream 10 en máquina virtual. Datos: usuario `jmarquez`, IP `192.168.0.11`.
+Servidor CentOS Stream 10 en máquina virtual. 
+
+Datos:
+
+Usuario: jmarquez
+
+IP: 192.168.0.11
 
 ## 02. Despliegue y configuración
 Comandos de identificación y conectividad:
@@ -11,7 +17,7 @@ ip a
 ping -c 10 8.8.8.8
 ```
 
-Hostname personalizado: **[localhost]**.
+Hostname personalizado: localhost.
 
 ## 03. Aseguramiento Seguridad SELinux y Firewall
 ```bash
