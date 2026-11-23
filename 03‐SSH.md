@@ -15,41 +15,41 @@ Se verificó que el servicio SSH estuviera instalado y funcionando.
 
 Comando utilizado:
 
-    sudo systemctl status sshd
+- sudo systemctl status sshd
 
 Se configuró el puerto personalizado 2222 en el archivo:
 
-    /etc/ssh/sshd_config
+- /etc/ssh/sshd_config
 
 Antes de modificar la configuración se realizó un respaldo:
 
-    /etc/ssh/sshd_config.backup
+- /etc/ssh/sshd_config.backup
 
 Se comprobó que SSH estuviera escuchando en el puerto configurado mediante:
 
-    sudo ss -tlnp | grep sshd
+- sudo ss -tlnp | grep sshd
 
 **Respaldo de configuración:**
 
 Se realizó una copia de seguridad de la configuración actual de SSH mediante:
 
-    sudo cp -a /etc/ssh/sshd_config /root/backups_interciclo/sshd_config.backup
+- sudo cp -a /etc/ssh/sshd_config /root/backups_interciclo/sshd_config.backup
 
 Archivo de respaldo:
 
-    /root/backups_interciclo/sshd_config.backup
+- /root/backups_interciclo/sshd_config.backup
 
 ## 3. Aseguramiento Seguridad SELinux/Firewall
 
 Se comprobó el estado de SELinux mediante:
 
-    getenforce
+- getenforce
 
 Resultado obtenido: Enforcing.
 
 También se verificaron las reglas del firewall mediante:
 
-    sudo firewall-cmd --list-all
+- sudo firewall-cmd --list-all
 
 Se comprobó que el puerto TCP 2222 estuviera permitido para el acceso SSH.
 
