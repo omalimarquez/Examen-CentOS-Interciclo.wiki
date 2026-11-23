@@ -15,14 +15,14 @@ DNS permite convertir nombres de dominio en direcciones IP. Se configuró la zon
 
 Se instalaron los paquetes bind y bind-utils mediante el comando:
 
-    sudo dnf install bind bind-utils -y
+- sudo dnf install bind bind-utils -y
 
 ### Respaldo
 
 Antes de modificar la configuración se creó una copia de seguridad:
 
-    sudo mkdir -p /root/backups_interciclo
-    sudo cp -a /etc/named.conf /root/backups_interciclo/named.conf.backup
+ - sudo mkdir -p /root/backups_interciclo
+ - sudo cp -a /etc/named.conf /root/backups_interciclo/named.conf.backup
 
 ### Configuración
 
@@ -38,11 +38,11 @@ Se creó el archivo /var/named/interciclo.lab.zone con los siguientes registros:
 
 Se comprobaron los archivos de configuración y se inició el servicio named.
 
-    sudo named-checkconf
-    sudo named-checkzone interciclo.lab /var/named/interciclo.lab.zone
-    sudo systemctl enable named
-    sudo systemctl start named
-    sudo systemctl status named
+- sudo named-checkconf
+- sudo named-checkzone interciclo.lab /var/named/interciclo.lab.zone
+- sudo systemctl enable named
+- sudo systemctl start named
+- sudo systemctl status named
 
 El servicio quedó activo y en ejecución.
 
@@ -50,33 +50,33 @@ El servicio quedó activo y en ejecución.
 
 Se configuraron los permisos del archivo de zona y se restauró su contexto de SELinux.
 
-    sudo chown root:named /var/named/interciclo.lab.zone
-    sudo chmod 640 /var/named/interciclo.lab.zone
-    sudo restorecon -v /var/named/interciclo.lab.zone
+- sudo chown root:named /var/named/interciclo.lab.zone
+- sudo chmod 640 /var/named/interciclo.lab.zone
+- sudo restorecon -v /var/named/interciclo.lab.zone
 
 Se habilitó el servicio DNS en el firewall.
 
-    sudo firewall-cmd --permanent --add-service=dns
-    sudo firewall-cmd --reload
-    sudo firewall-cmd --list-all
+- sudo firewall-cmd --permanent --add-service=dns
+- sudo firewall-cmd --reload
+- sudo firewall-cmd --list-all
 
 Para comprobar SELinux:
 
-    getenforce
+- getenforce
 
 ## 04. Pruebas de Aceptación y Troubleshooting
 
 Se realizaron consultas DNS desde CentOS mediante:
 
-    dig @127.0.0.1 interciclo.lab SOA
-    dig @192.168.0.3 web.interciclo.lab +short
-    dig @192.168.0.3 ssh.interciclo.lab +short
+- dig @127.0.0.1 interciclo.lab SOA
+- dig @192.168.0.3 web.interciclo.lab +short
+- dig @192.168.0.3 ssh.interciclo.lab +short
 
 Las consultas de los registros web y SSH devolvieron la dirección IP 192.168.0.3.
 
 También se realizó una consulta desde Windows:
 
-    nslookup web.interciclo.lab 192.168.0.3
+- nslookup web.interciclo.lab 192.168.0.3
 
 ### Problema encontrado y solución
 
