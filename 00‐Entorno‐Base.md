@@ -10,20 +10,20 @@ IP: 192.168.0.11
 ## 02. Despliegue y configuración
 Comandos de identificación y conectividad:
 
-```bash
-whoami
-hostname
-ip a
-ping -c 10 8.8.8.8
-```
+
+- whoami
+- hostname
+- ip a
+- ping -c 10 8.8.8.8
+
 
 Hostname personalizado: localhost.
 
 ## 03. Aseguramiento Seguridad SELinux y Firewall
-```bash
-sudo firewall-cmd --state
-sudo firewall-cmd --list-all
-```
+
+- sudo firewall-cmd --state
+- sudo firewall-cmd --list-all
+
 Mantener SELinux y firewalld activos.
 
 ## 04. Pruebas de Aceptación y Troubleshooting
